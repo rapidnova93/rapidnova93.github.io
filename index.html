@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第一夜小妾把老爷累死了_古装宅斗短剧_都市情感逆袭剧集</title>
+<meta name="description" content="第一夜小妾把老爷累死了是一部古装宅斗短剧，收录该剧的分集剧情、角色关系、深度解析、观众评论与相关资讯，适合喜欢反套路宅斗与情感逆袭题材的短剧观众追更。">
+<meta name="keywords" content="古装宅斗短剧,小妾逆袭,老爷暴毙,分集剧情,反套路爽剧">
+<style>
+:root{
+  --ink:#1c1418;
+  --ink-soft:#4a3a42;
+  --muted:#7d6a72;
+  --line:#e6d9de;
+  --paper:#fbf7f4;
+  --panel:#ffffff;
+  --panel-2:#f6ecee;
+  --brand:#8c1f3f;
+  --brand-deep:#5e1029;
+  --brand-soft:#f3dde4;
+  --gold:#b8860b;
+  --gold-soft:#fbf1d4;
+  --ok:#2f6b4a;
+  --radius:14px;
+  --radius-sm:8px;
+  --shadow:0 2px 10px rgba(28,20,24,.06);
+  --shadow-lg:0 10px 30px rgba(28,20,24,.12);
+  --sticky-h:104px;
+  --font:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --serif:"Noto Serif SC","Songti SC",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.35;margin:0}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.3em}
+li{margin:.3em 0}
+section[id],div[id]{scroll-margin-top:var(--sticky-h)}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#fff;
+}
+.announce{
+  font-size:13px;
+  padding:7px 20px;
+  display:flex;align-items:center;gap:10px;
+  background:rgba(0,0,0,.16);
+  border-bottom:1px solid rgba(255,255,255,.12);
+  overflow:hidden;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:#ffd76e;
+  flex:0 0 auto;box-shadow:0 0 0 3px rgba(255,215,110,.25);
+}
+.announce .label{
+  font-weight:700;letter-spacing:.5px;flex:0 0 auto;
+  background:#ffd76e;color:var(--brand-deep);
+  border-radius:4px;padding:1px 7px;font-size:12px;
+}
+.announce p{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.95}
+.header{
+  display:flex;align-items:center;gap:22px;
+  padding:12px 24px;
+  max-width:1400px;margin:0 auto;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-mark{width:40px;height:40px;flex:0 0 auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-name{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.5px;color:#fff}
+.brand-sub{font-size:11px;letter-spacing:2px;color:#f6c9d6;text-transform:uppercase}
+.nav{display:flex;gap:4px;flex-wrap:wrap;flex:1 1 auto}
+.nav a{
+  font-size:14px;padding:6px 11px;border-radius:20px;color:#fbe6ec;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.16);color:#fff;outline:none}
+.search-wrap{position:relative;flex:0 0 210px}
+.search-wrap input{
+  width:100%;padding:8px 12px 8px 32px;border-radius:20px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:13px;outline:none;
+}
+.search-wrap input::placeholder{color:#f0cfd9}
+.search-wrap input:focus{border-color:#ffd76e;background:rgba(255,255,255,.22)}
+.search-ico{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:14px;height:14px;opacity:.8}
+.search-result{
+  position:absolute;top:calc(100% + 8px);left:0;right:0;
+  background:#fff;color:var(--ink);border-radius:10px;box-shadow:var(--shadow-lg);
+  max-height:280px;overflow:auto;display:none;z-index:80;font-size:13px;
+}
+.search-result.show{display:block}
+.search-result .sr-item{padding:8px 12px;border-bottom:1px solid var(--line)}
+.search-result .sr-item:last-child{border-bottom:none}
+.search-result .sr-empty{padding:12px;color:var(--muted)}
+.menu-btn{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:6px 10px;font-size:13px}
+
+/* 布局 */
+.wrap{max-width:1360px;margin:0 auto;padding:0 24px}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:30px;align-items:start;padding:26px 0 10px}
+.side{
+  position:sticky;top:calc(var(--sticky-h) + 12px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 14px;box-shadow:var(--shadow);
+}
+.side h2{font-size:14px;letter-spacing:1px;color:var(--muted);margin-bottom:10px;font-weight:700}
+.channels{list-style:none;padding:0;margin:0}
+.channels li{margin:0}
+.channels a{
+  display:flex;justify-content:space-between;gap:8px;
+  padding:8px 9px;border-radius:8px;font-size:14px;color:var(--ink-soft);
+  transition:background .16s,color .16s;
+}
+.channels a:hover,.channels a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.channels .cnt{font-size:12px;color:var(--muted)}
+.side-note{
+  margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);
+  font-size:12.5px;color:var(--muted);line-height:1.7;
+}
+.side-note b{color:var(--brand)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  border-radius:var(--radius);
+  background:linear-gradient(135deg,#3d0a1c 0%,#7a1733 55%,#a8324f 100%);
+  color:#fff;padding:38px 34px 30px;box-shadow:var(--shadow-lg);
+}
+.hero::after{
+  content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,215,110,.32),transparent 68%);
+}
+.hero::before{
+  content:"";position:absolute;left:-60px;bottom:-70px;width:220px;height:220px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-inner{position:relative;z-index:2;max-width:720px}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:1px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:4px 12px;border-radius:20px;margin-bottom:14px;
+}
+.hero h1{
+  font-size:clamp(24px,3.4vw,40px);letter-spacing:1px;margin-bottom:14px;
+  text-shadow:0 2px 12px rgba(0,0,0,.25);
+}
+.hero-desc{font-size:15px;color:#fbe1e8;max-width:600px;margin-bottom:20px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.btn{
+  display:inline-block;padding:10px 22px;border-radius:24px;font-size:14px;font-weight:700;
+  border:1px solid transparent;transition:transform .16s,background .16s;
+}
+.btn:focus-visible{outline:2px solid #ffd76e;outline-offset:2px}
+.btn-primary{background:#ffd76e;color:#45101f}
+.btn-primary:hover{background:#ffe49a;transform:translateY(-1px)}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:18px;max-width:560px;
+}
+.hero-stats .num{font-family:var(--serif);font-size:22px;font-weight:700;color:#ffd76e}
+.hero-stats .lbl{font-size:12px;color:#f3d3dc}
+
+/* 板块通用 */
+.block{margin-bottom:34px}
+.block-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.block-head h2{font-size:21px;color:var(--brand-deep);letter-spacing:.5px}
+.block-head .sub{font-size:13px;color:var(--muted)}
+.block-desc{font-size:14px;color:var(--ink-soft);margin-bottom:16px}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow);
+  font-size:15px;color:var(--ink-soft);
+}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:var(--brand-deep)}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.card img{width:100%;height:150px;object-fit:cover}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:6px;flex:1}
+.type-tag{
+  align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.5px;
+  background:var(--brand-soft);color:var(--brand-deep);border-radius:4px;padding:2px 8px;
+}
+.card-title{font-size:15.5px;font-weight:700;color:var(--ink)}
+.card-note{font-size:13px;color:var(--muted);line-height:1.65;flex:1}
+.card-meta{font-size:12px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:8px}
+.card-meta .hot{color:var(--brand);font-weight:700}
+.mini-tags{display:flex;gap:6px;flex-wrap:wrap}
+.mini-tags span{font-size:11.5px;background:var(--panel-2);color:var(--ink-soft);border-radius:4px;padding:1px 7px}
+
+/* 更新流 */
+.updates{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.update-item{
+  display:flex;gap:14px;padding:12px 16px;border-bottom:1px solid var(--line);align-items:flex-start;
+}
+.update-item:last-child{border-bottom:none}
+.update-time{flex:0 0 84px;font-size:12.5px;color:var(--brand);font-weight:700;letter-spacing:.3px}
+.update-main{flex:1;min-width:0}
+.update-name{font-size:14.5px;font-weight:700;color:var(--ink)}
+.update-text{font-size:13px;color:var(--muted)}
+
+/* 分类 */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px;text-align:left;display:flex;flex-direction:column;gap:4px;
+  transition:border-color .16s,background .16s;
+}
+.cat:hover,.cat:focus-visible{border-color:var(--brand);background:var(--brand-soft);outline:none}
+.cat b{font-size:15px;color:var(--brand-deep)}
+.cat span{font-size:12px;color:var(--muted)}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow);
+}
+.article h3{font-size:17.5px;color:var(--brand-deep);margin:22px 0 8px;padding-left:10px;border-left:3px solid var(--gold)}
+.article h3:first-of-type{margin-top:6px}
+.article p{font-size:15px;color:var(--ink-soft)}
+.article ul li{font-size:14.5px;color:var(--ink-soft)}
+.article .lead{font-size:15px;color:var(--ink);background:var(--gold-soft);border-radius:var(--radius-sm);padding:14px 16px}
+
+/* 步骤 */
+.steps{counter-reset:s;display:grid;gap:12px;list-style:none;padding:0;margin:0}
+.steps li{
+  counter-increment:s;position:relative;padding:14px 16px 14px 54px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  font-size:14px;color:var(--ink-soft);
+}
+.steps li::before{
+  content:counter(s);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;
+  background:var(--brand);color:#fff;font-family:var(--serif);font-weight:700;font-size:14px;
+  display:grid;place-items:center;
+}
+.steps li b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:2px}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 16px;box-shadow:var(--shadow);
+}
+.faq details[open]{border-color:var(--brand);background:#fffdfd}
+.faq summary{
+  cursor:pointer;padding:13px 0;font-size:14.5px;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:19px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+.faq .ans{font-size:14px;color:var(--ink-soft);padding:0 0 14px;border-top:1px dashed var(--line);padding-top:10px}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:13px 15px;font-size:13.5px;color:var(--ink-soft);box-shadow:var(--shadow);
+}
+.comment .who{display:flex;justify-content:space-between;align-items:center;margin-bottom:5px}
+.comment .nick{font-weight:700;color:var(--brand-deep);font-size:13.5px}
+.comment .when{font-size:11.5px;color:var(--muted)}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.news-item{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.news-item img{width:100%;height:140px;object-fit:cover}
+.news-body{padding:13px 15px 15px}
+.news-body h4{font-size:15px;margin-bottom:5px;color:var(--ink)}
+.news-date{font-size:12px;color:var(--brand);font-weight:700;margin-bottom:5px}
+.news-body p{font-size:13px;color:var(--muted);margin:0}
+
+/* 推荐标签 */
+.reco-tags{display:flex;flex-wrap:wrap;gap:9px}
+.reco-tags a{
+  font-size:13.5px;padding:7px 15px;border-radius:20px;border:1px solid var(--line);
+  background:var(--panel);color:var(--ink-soft);transition:all .16s;
+}
+.reco-tags a:hover,.reco-tags a:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand);outline:none}
+
+/* 榜单 */
+.rank{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.rank-row{display:flex;align-items:center;gap:14px;padding:11px 16px;border-bottom:1px solid var(--line)}
+.rank-row:last-child{border-bottom:none}
+.rank-no{
+  width:26px;height:26px;flex:0 0 auto;border-radius:6px;display:grid;place-items:center;
+  font-family:var(--serif);font-weight:700;font-size:13.5px;background:var(--panel-2);color:var(--muted);
+}
+.rank-row:nth-child(1) .rank-no{background:var(--brand);color:#fff}
+.rank-row:nth-child(2) .rank-no{background:#c9a227;color:#fff}
+.rank-row:nth-child(3) .rank-no{background:#a8794b;color:#fff}
+.rank-name{flex:1;font-size:14.5px;font-weight:700;min-width:0}
+.rank-type{font-size:12px;color:var(--muted);flex:0 0 auto}
+.rank-hot{font-size:12.5px;color:var(--brand);font-weight:700;flex:0 0 auto}
+
+/* 时间线 */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 18px 34px;font-size:14px;color:var(--ink-soft)}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:7px;width:12px;height:12px;border-radius:50%;
+  background:var(--panel);border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--ink);font-size:14.5px}
+.timeline .t{font-size:12px;color:var(--brand);font-weight:700}
+
+/* 页尾 */
+.footer{
+  margin-top:20px;background:#241018;color:#d9c6cd;padding:36px 0 20px;font-size:13.5px;
+}
+.footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px}
+.footer h4{font-size:14px;color:#fff;margin-bottom:10px;letter-spacing:.5px}
+.footer ul{list-style:none;padding:0;margin:0}
+.footer li{margin:6px 0}
+.footer a{color:#d9c6cd;transition:color .16s}
+.footer a:hover,.footer a:focus-visible{color:#ffd76e}
+.footer .f-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.footer .f-brand .brand-name{color:#fff}
+.footer .f-desc{font-size:12.5px;color:#a98d97;line-height:1.7}
+.footer-bottom{
+  max-width:1360px;margin:24px auto 0;padding:16px 24px 0;border-top:1px solid rgba(255,255,255,.12);
+  font-size:12px;color:#8f737e;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .layout{grid-template-columns:1fr}
+  .side{position:static;order:2}
+  .main-col{order:1}
+  .channels{display:flex;flex-wrap:wrap;gap:6px}
+  .channels li{flex:0 0 auto}
+  .channels a{background:var(--panel-2);border-radius:20px;padding:6px 13px}
+  .footer .wrap{grid-template-columns:1fr 1fr}
+  .search-wrap{flex:0 0 160px}
+}
+@media(max-width:740px){
+  :root{--sticky-h:96px}
+  .header{flex-wrap:wrap;gap:10px;padding:10px 16px}
+  .nav{order:3;width:100%;display:none;flex-direction:column;gap:2px;padding-bottom:8px}
+  .nav.open{display:flex}
+  .nav a{border-radius:8px;padding:9px 12px}
+  .menu-btn{display:block;margin-left:auto}
+  .search-wrap{order:4;flex:1 0 100%;margin-top:4px}
+  .hero{padding:26px 18px 22px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .wrap{padding:0 16px}
+  .article{padding:20px 18px}
+  .cards{grid-template-columns:1fr}
+  .footer .wrap{grid-template-columns:1fr}
+  .announce p{white-space:normal;line-height:1.4}
+  .topbar{position:sticky}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="announce">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="label">更新</span>
+    <p>11 月 25 日新增：第 9 集「寿宴翻账」上线，角色关系图补入二房线，本周共更新 6 条剧情档案。</p>
+  </div>
+  <div class="header">
+    <a class="brand" href="/#home" aria-label="第一夜小妾把老爷累死了 首页">
+      <svg class="brand-mark" viewBox="0 0 44 44" role="img" aria-label="品牌图形：烛火与折扇组合标志">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffd76e"/><stop offset="1" stop-color="#e0a63a"/>
+          </linearGradient>
+        </defs>
+        <circle cx="22" cy="22" r="20" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="1.4"/>
+        <path d="M22 8c3.2 5 6.4 8 6.4 12.4A6.4 6.4 0 0 1 22 26.8a6.4 6.4 0 0 1-6.4-6.4C15.6 16 18.8 13 22 8z" fill="url(#g1)"/>
+        <path d="M10 31h24" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+        <path d="M13 35h18" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".55"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">第一夜小妾把老爷累死了</span>
+        <span class="brand-sub">宅斗短剧档案</span>
+      </span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">频道菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="/#overview">剧集概览</a>
+      <a href="/#picks">精选条目</a>
+      <a href="/#updates">分集更新</a>
+      <a href="/#cats">题材分类</a>
+      <a href="/#deep">深度解析</a>
+      <a href="/#guide">追剧路径</a>
+      <a href="/#faq">常见问答</a>
+      <a href="/#comments">观众评论</a>
+      <a href="/#news">相关资讯</a>
+      <a href="/#rank">热度榜</a>
+    </nav>
+    <div class="search-wrap">
+      <svg class="search-ico" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="#fff" stroke-width="1.6"/><path d="M11 11l4 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <input type="search" id="searchInput" placeholder="搜角色、分集、题材…" aria-label="站内查找条目">
+      <div class="search-result" id="searchResult" role="listbox" aria-label="搜索结果"></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="side" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <ul class="channels">
+        <li><a href="/#cats">古装宅斗 <span class="cnt">34</span></a></li>
+        <li><a href="/#cats">小妾逆袭 <span class="cnt">22</span></a></li>
+        <li><a href="/#cats">老爷暴毙 <span class="cnt">9</span></a></li>
+        <li><a href="/#cats">家族争产 <span class="cnt">17</span></a></li>
+        <li><a href="/#cats">身份反转 <span class="cnt">26</span></a></li>
+        <li><a href="/#cats">丫鬟上位 <span class="cnt">15</span></a></li>
+        <li><a href="/#cats">先婚后爱 <span class="cnt">31</span></a></li>
+        <li><a href="/#cats">复仇爽剧 <span class="cnt">28</span></a></li>
+        <li><a href="/#cats">县衙审案 <span class="cnt">11</span></a></li>
+        <li><a href="/#cats">短剧速看 <span class="cnt">42</span></a></li>
+      </ul>
+      <div class="side-note">
+        <b>本周追更提示</b><br>
+        第 9 集「寿宴翻账」已上线，二房线并入主线，建议先补第 5 集「药渣」再看。
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main class="main-col">
+
+      <!-- 首屏 -->
+      <section class="hero" id="home">
+        <div class="hero-inner">
+          <span class="hero-tag">古装宅斗 · 反套路短剧 · 已更至第 9 集</span>
+          <h1>第一夜小妾把老爷累死了</h1>
+          <p class="hero-desc">一部把「洞房夜」写成案件开场的古装宅斗短剧：老爷暴毙，小妾成嫌犯，家产、族谱、药方、账本逐一翻开。本页整理分集剧情、角色关系、题材对比与观众讨论，方便你按顺序补剧。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/#updates">看最新分集</a>
+            <a class="btn btn-ghost" href="/#deep">读剧情解析</a>
+          </div>
+          <div class="hero-stats">
+            <div><div class="num">9</div><div class="lbl">已上线集数</div></div>
+            <div><div class="num">4.7</div><div class="lbl">观众评分（5 分制）</div></div>
+            <div><div class="num">6.2 万</div><div class="lbl">追更人数</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1 概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>剧集概览：宅斗短剧里的「第一夜」写法</h2>
+          <span class="sub">题材方向与当前看点</span>
+        </div>
+        <div class="overview">
+          <p>《第一夜小妾把老爷累死了》属于古装宅斗短剧里的「开局即案件」分支。它不铺垫婚后生活，直接把洞房夜写成命案现场：老爷猝死，新进门的小妾成为第一嫌疑人，正房、二房、族老、县衙仵作在三天内轮番登场。剧集的核心不是甜宠，而是<strong>身份、亲缘与财产</strong>三条线的互相牵制。</p>
+          <p>从题材方向看，这类内容通常包含几条并行支线：一是<strong>小妾逆袭</strong>线，讲低位角色如何借一次危机完成身份抬升；二是<strong>家族争产</strong>线，涉及族谱、遗嘱、田契与铺面归属；三是<strong>县衙审案</strong>线，验尸、药渣、证词互相矛盾；四是<strong>身份反转</strong>线，丫鬟、奶娘、账房先生都可能是关键证人。本剧把四条线压进每集 8—12 分钟的篇幅，节奏偏快，信息密度较高。</p>
+          <p>当前值得关注的几条具体内容：第 7 集「药渣」首次给出毒理线索；第 8 集「二房认亲」把二房太太推上台面；第 9 集「寿宴翻账」用一场寿宴把家产账目全部摊开。角色关系上，小妾沈氏、正房柳氏、二房周氏、族老沈敬堂、仵作陈七构成五个信息源，几乎每集都会换一个视角重讲同一夜。喜欢反套路爽剧、又不想看长篇幅宅斗的观众，可以从第 1 集直接进入。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选条目 -->
+      <section class="block" id="picks">
+        <div class="block-head">
+          <h2>精选条目：值得先看的 8 个分集与衍生</h2>
+          <span class="sub">按信息量排序</span>
+        </div>
+        <p class="block-desc">以下条目按「对主线信息量的贡献」排列，不是按集数顺序。第一次接触建议先看第 1 集与第 7 集，再回补中间。</p>
+        <div class="cards">
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/xiaojie-di1ye/400/300" width="400" height="300" loading="lazy" alt="第一夜小妾把老爷累死了 第1集洞房夜命案剧照">
+            <div class="card-body">
+              <span class="type-tag">第 1 集</span>
+              <h3 class="card-title">洞房夜命案</h3>
+              <p class="card-note">开场 4 分钟即进入命案：老爷在洞房夜猝死，小妾沈氏衣衫不整被族人围住。全剧的证词矛盾从这里开始埋线。</p>
+              <div class="mini-tags"><span>开局</span><span>命案</span><span>证词</span></div>
+              <div class="card-meta"><span class="hot">热度 98</span><span>评分 4.8</span><span>8 分 40 秒</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/yaozha-jie7/400/300" width="400" height="300" loading="lazy" alt="第7集药渣 药铺柜台与药渣特写剧照">
+            <div class="card-body">
+              <span class="type-tag">第 7 集</span>
+              <h3 class="card-title">药渣</h3>
+              <p class="card-note">仵作陈七从药渣里拣出曼陀罗籽，推翻「累死」的初步结论。这一集是全剧毒理线索的转折点，值得单独回看。</p>
+              <div class="mini-tags"><span>毒理</span><span>仵作</span><span>反转</span></div>
+              <div class="card-meta"><span class="hot">热度 95</span><span>评分 4.9</span><span>10 分 05 秒</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/erfang-jie8/400/300" width="400" height="300" loading="lazy" alt="第8集二房认亲 二房太太在祠堂认亲剧照">
+            <div class="card-body">
+              <span class="type-tag">第 8 集</span>
+              <h3 class="card-title">二房认亲</h3>
+              <p class="card-note">二房周氏带着族谱副本回府认亲，主张老爷生前已将东街两间铺面划给二房。家族争产线正式并入主线。</p>
+              <div class="mini-tags"><span>族谱</span><span>争产</span><span>祠堂</span></div>
+              <div class="card-meta"><span class="hot">热度 91</span><span>评分 4.6</span><span>9 分 22 秒</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/shouyan-jie9/400/300" width="400" height="300" loading="lazy" alt="第9集寿宴翻账 寿宴厅堂翻账本剧照">
+            <div class="card-body">
+              <span class="type-tag">第 9 集 · 新</span>
+              <h3 class="card-title">寿宴翻账</h3>
+              <p class="card-note">族老寿宴上，账房先生被逼当场翻账，田契与药钱对不上。最新一集，把「谁在付药钱」变成了核心疑点。</p>
+              <div class="mini-tags"><span>账本</span><span>族老</span><span>新上线</span></div>
+              <div class="card-meta"><span class="hot">热度 89</span><span>评分 4.7</span><span>11 分 10 秒</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/zhengfang-liushi/400/300" width="400" height="300" loading="lazy" alt="正房柳氏在佛堂捻珠剧照">
+            <div class="card-body">
+              <span class="type-tag">角色档案</span>
+              <h3 class="card-title">正房柳氏</h3>
+              <p class="card-note">表面念佛不管事，实际掌握府中中馈十二年。她的每一次沉默都对应一笔说不清的开销，是前三集最大的信息盲区。</p>
+              <div class="mini-tags"><span>中馈</span><span>佛堂</span><span>关键证人</span></div>
+              <div class="card-meta"><span class="hot">讨论 3200+</span><span>人设 4.8</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/shen-shi-xiaoqie/400/300" width="400" height="300" loading="lazy" alt="小妾沈氏在柴房写状纸剧照">
+            <div class="card-body">
+              <span class="type-tag">角色档案</span>
+              <h3 class="card-title">小妾沈氏</h3>
+              <p class="card-note">绸缎庄账房之女，会看账、识字、懂药材行情。她不是纯受害者，第一次自证清白时就用了一页账目反将一军。</p>
+              <div class="mini-tags"><span>逆袭</span><span>看账</span><span>自证</span></div>
+              <div class="card-meta"><span class="hot">讨论 5100+</span><span>人设 4.9</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/chenqi-wuzuo/400/300" width="400" height="300" loading="lazy" alt="仵作陈七在县衙验尸房检视证物剧照">
+            <div class="card-body">
+              <span class="type-tag">角色档案</span>
+              <h3 class="card-title">仵作陈七</h3>
+              <p class="card-note">县衙仵作，说话慢、下手快。他坚持「先看指甲再看舌头」的验尸顺序，第 4 集的一处指甲青痕是全剧最早伏笔。</p>
+              <div class="mini-tags"><span>验尸</span><span>县衙</span><span>伏笔</span></div>
+              <div class="card-meta"><span class="hot">讨论 1800+</span><span>人设 4.7</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/zhangfang-xiansheng/400/300" width="400" height="300" loading="lazy" alt="账房先生在灯下核对田契账本剧照">
+            <div class="card-body">
+              <span class="type-tag">配角线</span>
+              <h3 class="card-title">账房先生与田契</h3>
+              <p class="card-note">全剧唯一能同时接触田契、药钱和月例银子的人。第 9 集之后，他的证词可信度成为观众争论焦点。</p>
+              <div class="mini-tags"><span>田契</span><span>月例</span><span>争议</span></div>
+              <div class="card-meta"><span class="hot">讨论 2400+</span><span>人设 4.5</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2>分集更新与动态</h2>
+          <span class="sub">截至 2026-11-25</span>
+        </div>
+        <div class="updates">
+          <div class="update-item"><span class="update-time">今天 09:30</span><div class="update-main"><div class="update-name">第 9 集「寿宴翻账」上线</div><div class="update-text">账房先生当众翻账，田契与药钱差额被点出，二房当场离席。</div></div></div>
+          <div class="update-item"><span class="update-time">今天 08:10</span><div class="update-main"><div class="update-name">角色关系图补入二房线</div><div class="update-text">新增周氏与老爷的婚书年份，与族谱记载相差一年，成为新疑点。</div></div></div>
+          <div class="update-item"><span class="update-time">昨天 21:10</span><div class="update-main"><div class="update-name">第 8 集「二房认亲」弹幕破 2 万</div><div class="update-text">祠堂认亲段落的弹幕密度全剧最高，观众集中讨论族谱副本真伪。</div></div></div>
+          <div class="update-item"><span class="update-time">11 月 23 日</span><div class="update-main"><div class="update-name">第 7 集「药渣」加更花絮</div><div class="update-text">仵作验药渣的道具说明公开，曼陀罗籽为可食用替代道具。</div></div></div>
+          <div class="update-item"><span class="update-time">11 月 21 日</span><div class="update-main"><div class="update-name">第 6 集「柴房夜话」上线</div><div class="update-text">小妾沈氏与丫鬟阿棠在柴房对证词，第一次出现「谁先熄灯」的分歧。</div></div></div>
+          <div class="update-item"><span class="update-time">11 月 18 日</span><div class="update-main"><div class="update-name">第 5 集「药方」上线</div><div class="update-text">药方上多出一味甘草，与老爷常年服用的药相冲，成为毒理线起点。</div></div></div>
+          <div class="update-item"><span class="update-time">11 月 15 日</span><div class="update-main"><div class="update-name">第 4 集「指甲青痕」上线</div><div class="update-text">仵作陈七在验尸时记录指甲青痕，观众回看第 1 集发现早有镜头。</div></div></div>
+          <div class="update-item"><span class="update-time">11 月 12 日</span><div class="update-main"><div class="update-name">第 3 集「族老问话」上线</div><div class="update-text">族老沈敬堂主持问话，正房柳氏首次开口，却只说了三句话。</div></div></div>
+          <div class="update-item"><span class="update-time">11 月 9 日</span><div class="update-main"><div class="update-name">第 2 集「验尸」上线</div><div class="update-text">县衙验尸流程完整呈现，初步结论为「劳累过度，心虚而亡」。</div></div></div>
+          <div class="update-item"><span class="update-time">11 月 6 日</span><div class="update-main"><div class="update-name">第 1 集「洞房夜命案」上线</div><div class="update-text">首集 4 分钟进入命案，小妾沈氏被族人围在洞房门口。</div></div></div>
+        </div>
+      </section>
+
+      <!-- 4 分类 -->
+      <section class="block" id="cats">
+        <div class="block-head">
+          <h2>题材分类入口</h2>
+          <span class="sub">按你常搜的类别词归类</span>
+        </div>
+        <p class="block-desc">点选后跳转到对应分类说明位置，可据此判断要不要继续追同类短剧。</p>
+        <div class="cats">
+          <a class="cat" href="/#deep"><b>古装宅斗</b><span>内宅权力与规矩</span></a>
+          <a class="cat" href="/#deep"><b>小妾逆袭</b><span>低位角色翻盘</span></a>
+          <a class="cat" href="/#picks"><b>老爷暴毙</b><span>开局即命案</span></a>
+          <a class="cat" href="/#deep"><b>家族争产</b><span>田契、遗嘱、族谱</span></a>
+          <a class="cat" href="/#picks"><b>身份反转</b><span>丫鬟与账房疑云</span></a>
+          <a class="cat" href="/#guide"><b>先婚后爱</b><span>婚后关系重建</span></a>
+          <a class="cat" href="/#guide"><b>复仇爽剧</b><span>快节奏反击</span></a>
+          <a class="cat" href="/#faq"><b>县衙审案</b><span>验尸与证词</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2>深度解析：这条「第一夜」线为什么能立住</h2>
+          <span class="sub">类型差异、角色功能与判断维度</span>
+        </div>
+        <article class="article">
+          <p class="lead">把「洞房夜」直接写成命案现场，是古装宅斗短剧里风险很高的一种开场：观众还没建立角色好感，就得先接受一桩死亡。这条线能立住，靠的不是猎奇，而是把死亡拆成可被追问的细节。</p>
+
+          <h3>一、和常规宅斗的差别在哪</h3>
+          <p>常规宅斗剧的开局通常是「进门—立规矩—被欺压—反击」，节奏慢，靠日常摩擦积累情绪。《第一夜小妾把老爷累死了》把前三个阶段压缩进一集，用一个死亡事件替代所有日常摩擦。这样做的直接结果是：<strong>每一场戏都必须提供证词或物证</strong>，不能只演情绪。</p>
+          <p>差别还体现在视角上。多数宅斗剧以正房或嫡女为主视角，本剧把小妾沈氏放在叙述中心，但她并不是全知视角。第 3 集之前，观众知道的比她多；第 5 集之后，观众知道的比她少。这种视角切换让「谁在说谎」变成持续悬念。</p>
+
+          <h3>二、五个信息源如何互相牵制</h3>
+          <ul>
+            <li><strong>小妾沈氏</strong>：会看账、识药材，提供账目与药方两条线，但自身嫌疑最大，证词天然不被采信。</li>
+            <li><strong>正房柳氏</strong>：掌握中馈十二年，能解释每一笔开销，却偏偏在关键处沉默，是信息量最大也最不配合的人。</li>
+            <li><strong>二房周氏</strong>：带着族谱副本回府，主张铺面归属，动机明确，反而最容易被人利用。</li>
+            <li><strong>仵作陈七</strong>：只认验尸结果，不站队，是全剧唯一相对中立的角色，但他也有自己的职业顾虑。</li>
+            <li><strong>族老沈敬堂</strong>：主持问话、决定家法，他的态度变化直接决定小妾能不能留在府里。</li>
+          </ul>
+          <p>这五个人的证词几乎从不完全一致。第 1 集对「谁先熄灯」有三种说法，第 6 集又出现第四种。剧集没有急着给出正确答案，而是让矛盾本身成为推进力。</p>
+
+          <h3>三、判断一集值不值得细看的三个维度</h3>
+          <p>这类信息密度高的短剧，并不是每集都需要逐帧看。可以用三个维度快速判断：</p>
+          <ul>
+            <li><strong>是否出现新物证</strong>：药渣、田契、婚书、指甲青痕，每出现一件，主线的可能性就重排一次。</li>
+            <li><strong>是否有人改口</strong>：证词变化往往比新证据更重要，第 8 集二房改口就是典型。</li>
+            <li><strong>是否有人获得新身份</strong>：认亲、抬籍、收房，身份变化会直接改变谁有资格说话。</li>
+          </ul>
+          <p>按这个标准，第 1、4、5、7、8、9 集属于必看，第 2、3、6 集可以倍速补。</p>
+
+          <h3>四、「累死」这个说法的双层含义</h3>
+          <p>剧名里的「累死」在剧中出现过两次。第一次是县衙初步结论，把死亡归因于劳累过度；第二次是第 7 集仵作的反问——如果真是劳累，为什么指甲发青、药渣里有曼陀罗籽。同一句话，从结论变成反讽，这是全剧结构上最巧的一处。</p>
+          <p>也正因为如此，观众在讨论时常常把「累死」当成一个需要被推翻的伪命题，而不是字面描述。这种处理让一部节奏很快的短剧，仍然保留了一层可以反复琢磨的余地。</p>
+        </article>
+      </section>
+
+      <!-- 6 追剧路径 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>追剧路径：先看什么，怎么判断值不值得投入</h2>
+          <span class="sub">内容消费顺序与比较依据</span>
+        </div>
+        <ol class="steps">
+          <li><b>先看第 1 集确认口味</b>前 4 分钟就进入命案，如果你能接受「开场即死亡、角色关系靠证词拼出来」的叙事方式，后面会越看越顺。</li>
+          <li><b>再跳到第 7 集看信息密度</b>「药渣」是全剧信息密度最高的一集，如果这一集让你觉得线索太碎，说明这类高密度短剧可能不适合连续追。</li>
+          <li><b>回补第 4、5 集打底</b>指甲青痕与药方多出的甘草，是理解第 7 集结论的前提，跳过会看不懂仵作的推理。</li>
+          <li><b>第 8、9 集连着看</b>二房认亲与寿宴翻账是同一场争产的两面，连着看才能理清田契、药钱与月例银子的对应关系。</li>
+          <li><b>同类条目比较时看三点</b>一看是否给物证，二看是否有人改口，三看身份变化是否影响话语权。三点都有的同类短剧，通常更耐看。</li>
+        </ol>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2>常见问答</h2>
+          <span class="sub">观众最常搜的 6 个问题</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>第一夜小妾把老爷累死了 一共多少集，多久更新一次？</summary>
+            <div class="ans">目前上线 9 集，单集 8—12 分钟。更新节奏为每周三集，通常在周二、周四、周六上午更新；11 月 25 日上线的第 9 集属于本周第二更。</div>
+          </details>
+          <details>
+            <summary>第一次接触这类古装宅斗短剧，从哪一集开始看比较好？</summary>
+            <div class="ans">直接从第 1 集开始最稳，因为命案发生在洞房夜，跳过会丢失证词矛盾的起点。如果只想先判断口味，可以先看第 7 集「药渣」，它是信息最集中、最能体现剧集风格的一集。</div>
+          </details>
+          <details>
+            <summary>「老爷暴毙」和「小妾逆袭」这两条线是什么关系？</summary>
+            <div class="ans">两条线互为因果。老爷暴毙让小妾沈氏从边缘角色变成案件中心，她必须靠看账、识药材的能力自证，这个过程本身就是逆袭。逆袭不是靠恩宠，而是靠一次次拿出可被验证的细节。</div>
+          </details>
+          <details>
+            <summary>县衙审案线和家族争产线，哪条更影响结局？</summary>
+            <div class="ans">目前看争产线更关键。县衙审案决定小妾是否被定罪，家族争产决定她定罪后家产归谁。第 8、9 集把田契与药钱挂上钩之后，两条线已经很难分开看。</div>
+          </details>
+          <details>
+            <summary>这类宅斗短剧的评判标准通常是什么？</summary>
+            <div class="ans">常见看三点：物证是否前后一致、证词变化是否有动机、身份变化是否真的影响话语权。只靠情绪冲突、不给具体物证的同类短剧，通常中段就会疲软。</div>
+          </details>
+          <details>
+            <summary>正房柳氏到底是帮小妾还是害小妾？</summary>
+            <div class="ans">截至第 9 集仍没有明确答案。她既在族老问话时替小妾说过一句关键的话，也在账目上留下了说不清的开销。她的立场很可能取决于田契最终归谁，而不是取决于她喜不喜欢小妾。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>观众评论</h2>
+          <span class="sub">16 条，含中性评价</span>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="who"><span class="nick">灯下看账本</span><span class="when">今天 10:12</span></div>第 9 集账房翻账那段我回看了三遍，田契和药钱的差额写得挺细，不像随便糊弄。</div>
+          <div class="comment"><div class="who"><span class="nick">柴房门没关</span><span class="when">今天 09:48</span></div>柴房夜话那集节奏有点拖，两个人对证词对了快五分钟，其他集都挺紧的。</div>
+          <div class="comment"><div class="who"><span class="nick">阿棠的簪子</span><span class="when">昨天 22:31</span></div>丫鬟阿棠的戏份比我想的少，但她每次开口都在点关键信息，希望后面多给点。</div>
+          <div class="comment"><div class="who"><span class="nick">曼陀罗籽</span><span class="when">昨天 21:05</span></div>药渣那集的毒理我觉得有点简化，曼陀罗籽发作不会那么慢吧，不过看着爽就算了。</div>
+          <div class="comment"><div class="who"><span class="nick">正房念佛不念人</span><span class="when">昨天 20:17</span></div>柳氏这个角色写得好，什么都不说，但每句台词都能对上账，演员眼神也稳。</div>
+          <div class="comment"><div class="who"><span class="nick">县衙门口卖茶</span><span class="when">昨天 18:40</span></div>验尸那段流程还算讲究，先看指甲再看舌头，比很多同类短剧认真。</div>
+          <div class="comment"><div class="who"><span class="nick">二房周氏本人</span><span class="when">11 月 24 日</span></div>认亲那集我站周氏，族谱副本是她先拿出来的，反而被当成心虚，有点冤。</div>
+          <div class="comment"><div class="who"><span class="nick">沈敬堂的拐杖</span><span class="when">11 月 24 日</span></div>族老问话三句话就把局面压住，这种老演员撑场的感觉很对。</div>
+          <div class="comment"><div class="who"><span class="nick">甘草多一味</span><span class="when">11 月 23 日</span></div>药方多甘草这个伏笔埋得早，第 5 集一闪而过，到第 7 集才回收，编剧本子写得挺细。</div>
+          <div class="comment"><div class="who"><span class="nick">绸缎庄小账房</span><span class="when">11 月 23 日</span></div>沈氏会看账这个设定很实用，比单纯靠男主救的宅斗好看太多。</div>
+          <div class="comment"><div class="who"><span class="nick">指甲发青</span><span class="when">11 月 22 日</span></div>第 4 集陈七记指甲青痕的时候我就觉得有问题，果然第 7 集翻出来了，回头补第 1 集还有镜头。</div>
+          <div class="comment"><div class="who"><span class="nick">东街两间铺面</span><span class="when">11 月 22 日</span></div>争产线现在比命案线好看，铺面归属一牵出来，每个人的动机都清楚了。</div>
+          <div class="comment"><div class="who"><span class="nick">短剧速看党</span><span class="when">11 月 21 日</span></div>整体还行，但第 2、3 集确实可以倍速，信息量比前后几集低不少。</div>
+          <div class="comment"><div class="who"><span class="nick">月例银子记不清</span><span class="when">11 月 21 日</span></div>我对账目这块有点晕，月例银子和药钱的对应关系没看明白，可能要再刷一遍第 9 集。</div>
+          <div class="comment"><div class="who"><span class="nick">洞房门口那盏灯</span><span class="when">11 月 20 日</span></div>谁先熄灯这个点反复出现，四个人四种说法，我猜最后答案跟柳氏有关。</div>
+          <div class="comment"><div class="who"><span class="nick">不追长剧的人</span><span class="when">11 月 20 日</span></div>单集十来分钟，适合晚上睡前看两集。就是信息太密，走神一分钟就跟不上。</div>
+        </div>
+      </section>
+
+      <!-- 9 资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>相关资讯</h2>
+          <span class="sub">近期动态与社区焦点</span>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/jie9-shangxian/600/400" width="600" height="400" loading="lazy" alt="第9集寿宴翻账上线相关报道封面">
+            <div class="news-body">
+              <div class="news-date">2026-11-25</div>
+              <h4>第 9 集「寿宴翻账」上线，账目差额成新焦点</h4>
+              <p>本集把田契与药钱摆到同一张桌上，账房先生当众翻账，二房离席，观众开始重新核对前八集的支出细节。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/erfang-renqin/600/400" width="600" height="400" loading="lazy" alt="二房认亲剧情讨论配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-24</div>
+              <h4>「二房认亲」讨论升温，族谱副本真伪成争论点</h4>
+              <p>婚书年份与族谱记载相差一年，社区出现两种解读：抄录笔误，或刻意改年。剧组未在正片中给出结论。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/yaozha-huaxu/600/400" width="600" height="400" loading="lazy" alt="药渣集花絮道具说明图">
+            <div class="news-body">
+              <div class="news-date">2026-11-23</div>
+              <h4>「药渣」加更花絮：曼陀罗籽为可食用替代道具</h4>
+              <p>道具组说明验药渣戏份的拍摄细节，并公开仵作使用的药碾与筛具，回应观众对毒理呈现的疑问。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/duanju-paiban/600/400" width="600" height="400" loading="lazy" alt="古装宅斗短剧排播趋势配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-19</div>
+              <h4>古装宅斗短剧排播变化：单集时长向 10 分钟靠拢</h4>
+              <p>近期多部同类作品把单集压到 10 分钟上下，信息密度提高，观众回看率随之上升，本剧属于这一批的代表。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/wuzuo-chenqi/600/400" width="600" height="400" loading="lazy" alt="仵作陈七验尸流程讨论配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-16</div>
+              <h4>仵作陈七的验尸顺序被单独讨论，指甲青痕成热词</h4>
+              <p>第 4 集「指甲青痕」播出后，观众回看第 1 集发现同一镜头，社区开始整理全剧验尸相关细节清单。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/xiaojie-shenshi/600/400" width="600" height="400" loading="lazy" alt="小妾沈氏看账设定讨论配图">
+            <div class="news-body">
+              <div class="news-date">2026-11-11</div>
+              <h4>沈氏「会看账」的设定带动同类角色比较</h4>
+              <p>观众把沈氏与其他宅斗剧中的低位角色对比，讨论「靠技能自证」是否比「靠恩宠翻盘」更有说服力。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="reco">
+        <div class="block-head">
+          <h2>相关推荐</h2>
+          <span class="sub">延伸方向，不是热门条目</span>
+        </div>
+        <div class="reco-tags">
+          <a href="/#deep">验尸流程与仵作视角</a>
+          <a href="/#deep">族谱、婚书与田契的效力</a>
+          <a href="/#picks">账房先生在宅斗里的作用</a>
+          <a href="/#guide">开局即命案的短剧结构</a>
+          <a href="/#deep">正房与二房的中馈之争</a>
+          <a href="/#faq">宅斗短剧的物证一致性</a>
+          <a href="/#comments">观众对「累死」结论的讨论</a>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="block" id="rank">
+        <div class="block-head">
+          <h2>本周热度榜</h2>
+          <span class="sub">统计截至 2026-11-25 09:00</span>
+        </div>
+        <div class="rank">
+          <div class="rank-row"><span class="rank-no">1</span><span class="rank-name">第 1 集「洞房夜命案」</span><span class="rank-type">开局</span><span class="rank-hot">98</span></div>
+          <div class="rank-row"><span class="rank-no">2</span><span class="rank-name">第 7 集「药渣」</span><span class="rank-type">毒理</span><span class="rank-hot">95</span></div>
+          <div class="rank-row"><span class="rank-no">3</span><span class="rank-name">第 8 集「二房认亲」</span><span class="rank-type">争产</span><span class="rank-hot">91</span></div>
+          <div class="rank-row"><span class="rank-no">4</span><span class="rank-name">第 9 集「寿宴翻账」</span><span class="rank-type">账目</span><span class="rank-hot">89</span></div>
+          <div class="rank-row"><span class="rank-no">5</span><span class="rank-name">小妾沈氏 角色档案</span><span class="rank-type">角色</span><span class="rank-hot">86</span></div>
+          <div class="rank-row"><span class="rank-no">6</span><span class="rank-name">正房柳氏 角色档案</span><span class="rank-type">角色</span><span class="rank-hot">82</span></div>
+          <div class="rank-row"><span class="rank-no">7</span><span class="rank-name">第 5 集「药方」</span><span class="rank-type">伏笔</span><span class="rank-hot">78</span></div>
+          <div class="rank-row"><span class="rank-no">8</span><span class="rank-name">仵作陈七 角色档案</span><span class="rank-type">角色</span><span class="rank-hot">74</span></div>
+        </div>
+      </section>
+
+      <!-- 12 时间线 -->
+      <section class="block" id="timeline">
+        <div class="block-head">
+          <h2>剧情时间线：那一夜之后的三天</h2>
+          <span class="sub">按剧中时间整理</span>
+        </div>
+        <ul class="timeline">
+          <li><span class="t">第一夜 · 亥时</span><b>洞房夜命案</b>老爷在洞房内猝死，小妾沈氏被族人围住，谁先熄灯出现三种说法。</li>
+          <li><span class="t">第一日 · 卯时</span><b>县衙验尸</b>仵作陈七到场，初步结论为劳累过度，但记录下指甲青痕。</li>
+          <li><span class="t">第一日 · 午时</span><b>族老问话</b>族老沈敬堂主持问话，正房柳氏首次开口，只说了三句话。</li>
+          <li><span class="t">第二日 · 辰时</span><b>药方与药渣</b>药方多出一味甘草，药渣里拣出曼陀罗籽，毒理线成立。</li>
+          <li><span class="t">第二日 · 申时</span><b>柴房夜话</b>沈氏与丫鬟阿棠对证词，出现第四种「熄灯」说法。</li>
+          <li><span class="t">第三日 · 巳时</span><b>二房认亲</b>周氏带族谱副本回府，主张东街两间铺面归属二房。</li>
+          <li><span class="t">第三日 · 酉时</span><b>寿宴翻账</b>账房先生当众翻账，田契与药钱对不上，二房离席。</li>
+        </ul>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <div>
+      <div class="f-brand">
+        <svg width="32" height="32" viewBox="0 0 44 44" aria-hidden="true">
+          <circle cx="22" cy="22" r="20" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.4"/>
+          <path d="M22 8c3.2 5 6.4 8 6.4 12.4A6.4 6.4 0 0 1 22 26.8a6.4 6.4 0 0 1-6.4-6.4C15.6 16 18.8 13 22 8z" fill="#e0a63a"/>
+          <path d="M10 31h24" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".7"/>
+        </svg>
+        <span class="brand-name" style="font-family:var(--serif);font-size:16px">第一夜小妾把老爷累死了</span>
+      </div>
+      <p class="f-desc">古装宅斗短剧《第一夜小妾把老爷累死了》的条目整理站点，收录分集剧情、角色档案、题材对比与观众讨论。内容为剧集资料与观众观点汇总。</p>
+    </div>
+    <div>
+      <h4>内容入口</h4>
+      <ul>
+        <li><a href="/#overview">剧集概览</a></li>
+        <li><a href="/#picks">精选条目</a></li>
+        <li><a href="/#updates">分集更新</a></li>
+        <li><a href="/#deep">深度解析</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>题材分类</h4>
+      <ul>
+        <li><a href="/#cats">古装宅斗</a></li>
+        <li><a href="/#cats">小妾逆袭</a></li>
+        <li><a href="/#cats">家族争产</a></li>
+        <li><a href="/#cats">县衙审案</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>社区与问答</h4>
+      <ul>
+        <li><a href="/#faq">常见问答</a></li>
+        <li><a href="/#comments">观众评论</a></li>
+        <li><a href="/#news">相关资讯</a></li>
+        <li><a href="/#rank">本周热度榜</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 第一夜小妾把老爷累死了 条目整理站 · 内容含观众观点，不代表剧集官方立场</span>
+    <span>数据统计截至 2026-11-25 · 热度与评分为站内示例口径</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  if(menuBtn && nav){
+    menuBtn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 740){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var input = document.getElementById('searchInput');
+  var box = document.getElementById('searchResult');
+  if(input && box){
+    var items = [];
+    document.querySelectorAll('.card-title, .update-name, .news-body h4, .rank-name, .cat b, .faq summary').forEach(function(el){
+      var text = el.textContent.trim();
+      if(text && items.indexOf(text) === -1) items.push(text);
+    });
+    function render(q){
+      box.innerHTML = '';
+      if(!q){ box.classList.remove('show'); return; }
+      var hits = items.filter(function(t){ return t.toLowerCase().indexOf(q.toLowerCase()) !== -1; }).slice(0, 8);
+      if(hits.length === 0){
+        var empty = document.createElement('div');
+        empty.className = 'sr-empty';
+        empty.textContent = '没有找到「' + q + '」相关条目，试试角色名、集数或题材词。';
+        box.appendChild(empty);
+      } else {
+        hits.forEach(function(t){
+          var d = document.createElement('div');
+          d.className = 'sr-item';
+          d.setAttribute('role','option');
+          d.textContent = t;
+          box.appendChild(d);
+        });
+      }
+      box.classList.add('show');
+    }
+    input.addEventListener('input', function(){ render(input.value.trim()); });
+    input.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ input.value=''; render(''); input.blur(); } });
+    document.addEventListener('click', function(e){
+      if(!e.target.closest('.search-wrap')) box.classList.remove('show');
+    });
+  }
+})();
+</script>
+</body>
+                                 </html>
